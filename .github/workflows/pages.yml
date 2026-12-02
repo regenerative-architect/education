@@ -74,7 +74,7 @@ jobs:
           curl -sSfL -o "$RUNNER_TEMP/epubcheck.zip" https://github.com/w3c/epubcheck/releases/download/v5.3.0/epubcheck-5.3.0.zip
           unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
           echo "EPUBCHECK_JAR=$RUNNER_TEMP/epubcheck-5.3.0/epubcheck.jar" >> "$GITHUB_ENV"
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Install the Kiwix tools (libzim builds the package; kiwix-serve tests it like a reader would)
@@ -122,7 +122,7 @@ jobs:
         run: node tools/build-standalone.mjs
       - name: Make the library downloads (e-book, Markdown, Kolibri)
         run: node tools/build-downloads.mjs
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Make the Kiwix package (ZIM, with openZIM's python-libzim)
