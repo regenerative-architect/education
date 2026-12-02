@@ -47,7 +47,7 @@
     "unified": "11.0.5"
   },
   "devDependencies": {
-    "@cyclonedx/cyclonedx-library": "10.3.0",
+    "@cyclonedx/cyclonedx-library": "10.5.1",
     "@guidepup/virtual-screen-reader": "0.33.0",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
