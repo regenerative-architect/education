@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@cyclonedx/cyclonedx-library": "10.3.0",
-    "@guidepup/virtual-screen-reader": "0.33.0",
+    "@guidepup/virtual-screen-reader": "0.37.1",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
     "ajv-formats-draft2019": "1.6.1",
